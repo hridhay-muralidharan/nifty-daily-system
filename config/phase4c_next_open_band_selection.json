@@ -1,0 +1,22 @@
+{
+  "model_variant": "phase4c_momentum_2x_next_open",
+  "selection_scope": "OOS_only_2020_2025",
+  "selection_rule": [
+    "highest PooledExpectancy",
+    "then highest PooledProfitFactor",
+    "then highest ExecutedTrades",
+    "then lowest BandR"
+  ],
+  "tested_bands_r": [
+    0.15,
+    0.25,
+    0.35
+  ],
+  "selected_band_r": 0.15,
+  "entry_rule": "next_session_open_if_within_band",
+  "skip_rules": [
+    "next_open <= stop => SKIP_GAP_BELOW_STOP",
+    "next_open >= target => SKIP_GAP_ABOVE_TARGET",
+    "outside band => SKIP_OUTSIDE_ENTRY_BAND"
+  ]
+}

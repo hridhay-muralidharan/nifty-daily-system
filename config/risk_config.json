@@ -1,0 +1,7 @@
+﻿{
+  "position_sizing_mode": "fixed_shares",
+  "shares_per_signal": 1,
+  "currency": "INR",
+  "execution_intent": "trading_muscle_memory",
+  "notes": "Place exactly 1 share per fresh live signal. P&L scaling is intentionally deferred."
+}

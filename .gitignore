@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Local raw market data. Rebuild with scripts under research/data_pipeline/.
+data/index/*.csv
+data/stocks/**/*.csv
+
+# Generated reports. Keep curated proof artifacts below.
+output/*
+!output/README.md
+!output/phase4c_next_open_oos_band_report.csv
+!output/stock_suitability_report.csv
+!output/yearly_pnl_summary_next_open_2017_2026.csv
+
+# Live runtime state
+live/live_signal_state.json
+output/live_trade_report.csv
+output/2026_data_freshness_report.csv
+output/data_download_failures.csv
